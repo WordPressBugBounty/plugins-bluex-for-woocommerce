@@ -32,15 +32,9 @@ class WC_Correios_PudosMap
 			bluex_log('warning', 'PUDOS: PUDO NOT enabled. pudoEnable = ' . ($configData['pudoEnable'] ?? 'not set'));
 		}
 
-		// Comprobación con isset para evitar el error:
-		$this->_devMode = isset($configData['devOptions']) && $configData['devOptions'] === "yes";
-
-		// Decide the base path URL based on the devMode status
-		if ($this->_devMode && !empty($configData['alternativeBasePath'])) {
-			$this->_basePathUrl = $configData['alternativeBasePath'];
-		} else {
-			$this->_basePathUrl = 'https://eplin.api.blue.cl';
-		}
+		$settings = WC_Correios_Settings::get_instance();
+		$this->_devMode = $settings->get_dev_mode();
+		$this->_basePathUrl = $settings->get_base_path();
 
 	}
 

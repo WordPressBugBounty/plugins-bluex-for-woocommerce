@@ -12,7 +12,6 @@
 	'use strict';
 
 	var DEFAULT_DEBOUNCE_MS = 700;
-	var VERCEL_BYPASS_TOKEN = 'yaKsomr6OTvYXRWLlcOZRrT9MDhMWN8A';
 
 	function isActive(config) {
 		return !!config && config.widget_version === 'v2';
@@ -37,8 +36,8 @@
 			lang: config.lang || 'es',
 		});
 		// Vercel protects the qa/dev deployments; production is public.
-		if (base !== (config.widget_base_urls || {}).prod) {
-			params.set('x-vercel-protection-bypass', VERCEL_BYPASS_TOKEN);
+		if (config.widget_bypass_token && base !== (config.widget_base_urls || {}).prod) {
+			params.set('x-vercel-protection-bypass', config.widget_bypass_token);
 			params.set('x-vercel-set-bypass-cookie', 'samesitenone');
 		}
 		return base + '/widgets/pudos-map-checkout?' + params.toString();

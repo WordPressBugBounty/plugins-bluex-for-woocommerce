@@ -648,8 +648,7 @@ class WC_Correios_Blocks_Integration
 		);
 
 		// Prepare params
-		$devMode = isset($configData['devOptions']) && $configData['devOptions'] === "yes";
-		$basePathUrl = ($devMode && !empty($configData['alternativeBasePath'])) ? $configData['alternativeBasePath'] : 'https://eplin.api.blue.cl';
+		$basePathUrl = WC_Correios_Settings::get_instance()->get_base_path();
 
 		$params = array(
 			'ajax_url' => admin_url('admin-ajax.php'),

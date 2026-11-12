@@ -102,10 +102,8 @@ class WC_Correios_Integration extends WC_Integration
 
 		// Register AJAX actions
 		add_action('wp_ajax_validate_integration_is_active', array($this, 'ajax_validate_integration_is_active'));
-		add_action('wp_ajax_nopriv_validate_integration_is_active', array($this, 'ajax_validate_integration_is_active'));
 
 		add_action('wp_ajax_update_integration_credentials', array($this, 'ajax_update_integration_credentials'));
-		add_action('wp_ajax_nopriv_update_integration_credentials', array($this, 'ajax_update_integration_credentials'));
 
 		add_action('wp_ajax_save_integration_settings', array($this, 'ajax_save_integration_settings'));
 
@@ -697,7 +695,7 @@ class WC_Correios_Integration extends WC_Integration
 			$credentials = json_decode($credentials_raw, true);
 
 			if (empty($storeId) || empty($credentials) || !is_array($credentials) || !isset($credentials['clientKey']) || !isset($credentials['clientSecret'])) {
-				bluex_log('error', 'Invalid parameters for ajax_update_integration_credentials. StoreID: ' . $storeId . ' Credentials Raw: ' . $credentials_raw);
+				bluex_log('error', 'Invalid parameters for ajax_update_integration_credentials. StoreID: ' . $storeId);
 				wp_send_json_error(['message' => __('Parámetros inválidos o faltantes (storeId, credentials with clientKey/clientSecret).', 'woocommerce-correios')]);
 				return;
 			}

@@ -69,14 +69,32 @@ class WC_BlueX_Pudo_Widget_V2
 			return $params;
 		}
 
-		return array_merge($params, array(
+		$v2_params = array(
 			'widget_version'   => 'v2',
 			'widget_base_urls' => self::WIDGET_BASE_URLS,
 			'shop'             => WC_Correios_Settings::get_instance()->get_account_name(),
 			'ecommerce'        => 'woocommerce',
 			'lang'             => self::get_language(),
 			'cart_endpoint'    => WC_AJAX::get_endpoint(self::CART_ENDPOINT),
-		));
+		);
+
+		$bypass_token = self::bypass_token();
+		if ($bypass_token !== '') {
+			$v2_params['widget_bypass_token'] = $bypass_token;
+		}
+
+		return array_merge($params, $v2_params);
+	}
+
+	/**
+	 * @return string Empty outside debug builds.
+	 */
+	private static function bypass_token()
+	{
+		if (!defined('BLUEX_DEBUG') || BLUEX_DEBUG !== true || !defined('BLUEX_WIDGET_BYPASS_TOKEN')) {
+			return '';
+		}
+		return (string) BLUEX_WIDGET_BYPASS_TOKEN;
 	}
 
 	/**

@@ -70,14 +70,14 @@ class WC_Correios_API {
         register_rest_route('wc-bluex/v1', '/validate-integration', array(
             'methods' => 'GET',
             'callback' => array(new WC_Correios_Validate_Integration_Endpoint(), 'validate_integration'),
-            'permission_callback' => '__return_true',
+            'permission_callback' => array($this, 'check_permission'),
         ));
 
         // Update integration credentials
         register_rest_route('wc-bluex/v1', '/update-credentials', array(
             'methods' => 'POST',
             'callback' => array(new WC_Correios_Update_Credentials_Endpoint(), 'update_credentials'),
-            'permission_callback' => '__return_true',
+            'permission_callback' => array($this, 'check_permission'),
         ));
 
         // Save integration settings
@@ -167,7 +167,6 @@ class WC_Correios_API {
      * @return bool
      */
     public function check_permission() {
-        // return current_user_can('manage_woocommerce');
-        return true;
+        return current_user_can('manage_woocommerce');
     }
 }

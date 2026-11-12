@@ -94,7 +94,7 @@ class WC_Correios_Webhook
 		// Fetch configuration data from WooCommerce settings
 		$this->_configData = $this->get_settings_handler()->get_settings();
 		$this->_blueStatus = $this->_configData['noBlueStatus'] ?? 'wc-shipping-progress';
-		$this->_devMode = ($this->_configData['devOptions'] ?? 'no') === "yes";
+		$this->_devMode = $this->get_settings_handler()->get_dev_mode();
 
 		// API Key and Base Path are now handled by the API Client.
 		// $this->_blueApikey = $this->_configData['tracking_bxkey'];

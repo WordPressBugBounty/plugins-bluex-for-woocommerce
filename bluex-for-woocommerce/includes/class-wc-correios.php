@@ -10,6 +10,8 @@ if (!defined('ABSPATH')) {
 	exit;
 }
 
+include_once dirname(__FILE__) . '/logger/class-wc-bluex-logs-cleanup.php';
+
 /**
  * Plugins main class.
  */
@@ -23,9 +25,7 @@ class WC_Correios
 	{
 		add_action('init', array(__CLASS__, 'load_plugin_textdomain'), -1);
 
-		// Registramos los hooks de activación/desactivación
-		register_activation_hook(WC_CORREIOS_PLUGIN_FILE, array(__CLASS__, 'bluex_plugin_activate'));
-		register_deactivation_hook(WC_CORREIOS_PLUGIN_FILE, array(__CLASS__, 'deactivate_logger'));
+		WC_BlueX_Logs_Cleanup::init();
 
 		// Checks with WooCommerce is installed.
 		if (class_exists('WC_Integration')) {
@@ -100,7 +100,7 @@ class WC_Correios
 
 	public static function deactivate_logger()
 	{
-		require_once(plugin_dir_path(__FILE__) . 'logger/wc-logs-deactive-cron.php');
+		WC_BlueX_Logs_Cleanup::unschedule();
 	}
 
 	public static function bluex_create_logs_table()
@@ -127,10 +127,7 @@ class WC_Correios
 		// Crear la tabla de logs
 		self::bluex_create_logs_table();
 
-		// Programar la limpieza de logs
-		if (! wp_next_scheduled('bluex_clean_logs')) {
-			wp_schedule_event(time(), 'daily', 'bluex_clean_logs');
-		}
+		WC_BlueX_Logs_Cleanup::schedule();
 	}
 
 	/**

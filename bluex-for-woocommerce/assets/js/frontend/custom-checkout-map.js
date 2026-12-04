@@ -518,6 +518,7 @@ function initPudoV2() {
     getCustomer: readClassicAddress,
     getPersistedAgencyId: getConfirmedAgencyId,
     onSelection: persistPudoV2Selection,
+    onReselect: closePudoModal,
     onAddressDetected: applyDetectedAddressClassic,
   });
 

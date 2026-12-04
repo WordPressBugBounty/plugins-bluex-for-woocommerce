@@ -183,7 +183,7 @@
 	// ---- widget iframe ---------------------------------------------------------
 
 	const buildWidgetUrl = (confirmedAgencyId) => {
-		if (isV2) return V2.buildWidgetUrl(config, window.location.origin);
+		if (isV2) return V2.buildWidgetUrl(config, window.location.origin, 'inline');
 		const baseUrl = config.base_path_url || '';
 		let url = (config.widget_base_urls && config.widget_base_urls.prod) || '';
 		if (baseUrl.indexOf('qa') !== -1)  url = config.widget_base_urls.qa;

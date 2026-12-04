@@ -2,8 +2,8 @@
 Contributors: @soporteblue
 Tags: blue express rates, live rates, shipping rates, blue express, woocommerce shipping
 Requires at least: 4.5
-Tested up to: 7.1
-Stable tag: 3.4.1
+Tested up to: 7.2
+Stable tag: 3.4.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -128,3 +128,6 @@ create a rest api user, this must be in the advanced options and deliver it to B
 * Security: the checkout script no longer carries the access token for the pre-production pickup map; only debug builds receive it.
 * Fix: the Logs tab sends the REST nonce, so it keeps working with the stricter permissions.
 * Fix: the daily cleanup that removes plugin logs older than 7 days now runs; it was never scheduled before.
+= 3.4.2 - 2026-12-03 =
+* Compatibility verified with WordPress 7.2.
+* New: Punto Blue Express widget v2 for the Classic and Blocks checkouts (map and points list, geolocation, automatic point suggestion). It is selected with the new "Pickup widget version" option in the Blue Express settings and the two versions never run together. The selected point is kept across reloads and cleared when the delivery address changes, and the widget can correct an address it could not locate.

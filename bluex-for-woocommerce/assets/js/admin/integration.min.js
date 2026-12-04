@@ -7053,10 +7053,10 @@ function requireClient() {
   return client;
 }
 var clientExports = requireClient();
-const root = "_root_1wcjp_1";
-const appLayout = "_appLayout_1wcjp_11";
-const content = "_content_1wcjp_24";
-const developerTools = "_developerTools_1wcjp_31";
+const root = "_root_6xaj1_1";
+const appLayout = "_appLayout_6xaj1_21";
+const content = "_content_6xaj1_47";
+const developerTools = "_developerTools_6xaj1_61";
 const styles$i = {
   root,
   appLayout,
@@ -8696,15 +8696,15 @@ function useForm(props = {}) {
   _formControl.current.formState = getProxyFormState(formState, control);
   return _formControl.current;
 }
-const toast = "_toast_kwt6m_1";
-const visible = "_visible_kwt6m_17";
-const hidden = "_hidden_kwt6m_22";
-const success = "_success_kwt6m_27";
-const error$2 = "_error_kwt6m_31";
-const info$1 = "_info_kwt6m_35";
-const warning$1 = "_warning_kwt6m_39";
-const icon$3 = "_icon_kwt6m_43";
-const message$1 = "_message_kwt6m_64";
+const toast = "_toast_1hd6m_1";
+const visible = "_visible_1hd6m_33";
+const hidden = "_hidden_1hd6m_43";
+const success = "_success_1hd6m_53";
+const error$2 = "_error_1hd6m_61";
+const info$1 = "_info_1hd6m_69";
+const warning$1 = "_warning_1hd6m_77";
+const icon$3 = "_icon_1hd6m_85";
+const message$1 = "_message_1hd6m_127";
 const styles$g = {
   toast,
   visible,
@@ -8741,12 +8741,12 @@ const Toast = ({ message: message2, type = "success", duration = 3e3, onClose })
     }
   );
 };
-const row = "_row_12mfz_1";
-const disabled = "_disabled_12mfz_15";
-const input$2 = "_input_12mfz_20";
-const track$1 = "_track_12mfz_27";
-const label$4 = "_label_12mfz_68";
-const help$1 = "_help_12mfz_76";
+const row = "_row_7y3bj_1";
+const disabled = "_disabled_7y3bj_29";
+const input$2 = "_input_7y3bj_39";
+const track$1 = "_track_7y3bj_53";
+const label$4 = "_label_7y3bj_135";
+const help$1 = "_help_7y3bj_151";
 const styles$f = {
   row,
   disabled,
@@ -8802,28 +8802,28 @@ const StatusIcon = ({ name, className, size = 20 }) => /* @__PURE__ */ jsxRuntim
     children: /* @__PURE__ */ jsxRuntimeExports.jsx("path", { d: PATHS[name] })
   }
 );
-const card$1 = "_card_avmvr_3";
-const head = "_head_avmvr_14";
-const open = "_open_avmvr_32";
-const icon$2 = "_icon_avmvr_46";
-const toneBlue$1 = "_toneBlue_avmvr_55";
-const toneViolet$1 = "_toneViolet_avmvr_56";
-const toneGreen$1 = "_toneGreen_avmvr_57";
-const toneGray = "_toneGray_avmvr_58";
-const title$3 = "_title_avmvr_60";
-const description$1 = "_description_avmvr_67";
-const chevron = "_chevron_avmvr_75";
-const body = "_body_avmvr_85";
-const callout = "_callout_avmvr_97";
-const calloutIcon = "_calloutIcon_avmvr_110";
-const grid = "_grid_avmvr_116";
-const field = "_field_avmvr_122";
-const label$3 = "_label_avmvr_128";
-const fieldSelect = "_fieldSelect_avmvr_137";
-const nested = "_nested_avmvr_144";
-const help = "_help_avmvr_153";
-const actions$1 = "_actions_avmvr_161";
-const buttonOutline = "_buttonOutline_avmvr_167";
+const card$1 = "_card_9m0j7_5";
+const head = "_head_9m0j7_27";
+const open = "_open_9m0j7_63";
+const icon$2 = "_icon_9m0j7_91";
+const toneBlue$1 = "_toneBlue_9m0j7_109";
+const toneViolet$1 = "_toneViolet_9m0j7_111";
+const toneGreen$1 = "_toneGreen_9m0j7_113";
+const toneGray = "_toneGray_9m0j7_115";
+const title$3 = "_title_9m0j7_119";
+const description$1 = "_description_9m0j7_133";
+const chevron = "_chevron_9m0j7_149";
+const body = "_body_9m0j7_169";
+const callout = "_callout_9m0j7_193";
+const calloutIcon = "_calloutIcon_9m0j7_219";
+const grid = "_grid_9m0j7_231";
+const field = "_field_9m0j7_243";
+const label$3 = "_label_9m0j7_255";
+const fieldSelect = "_fieldSelect_9m0j7_273";
+const nested = "_nested_9m0j7_287";
+const help = "_help_9m0j7_305";
+const actions$1 = "_actions_9m0j7_321";
+const buttonOutline = "_buttonOutline_9m0j7_333";
 const cards$1 = {
   card: card$1,
   head,
@@ -8879,18 +8879,18 @@ const ConfigCard = ({ icon: icon2, tone = "blue", title: title2, description: de
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { id: bodyId, className: cards$1.body, hidden: !open2, children })
   ] });
 };
-const formContainer$1 = "_formContainer_1mnk9_1";
-const form$2 = "_form_1mnk9_1";
-const formTitle$1 = "_formTitle_1mnk9_16";
-const errorText$1 = "_errorText_1mnk9_23";
-const successText$1 = "_successText_1mnk9_31";
-const button$2 = "_button_1mnk9_39";
-const rowControlsItemLabel$1 = "_rowControlsItemLabel_1mnk9_62";
-const inputContainer = "_inputContainer_1mnk9_69";
-const buttonTest = "_buttonTest_1mnk9_73";
-const link$1 = "_link_1mnk9_85";
-const inputDisabled = "_inputDisabled_1mnk9_90";
-const labelWithMargin = "_labelWithMargin_1mnk9_95";
+const formContainer$1 = "_formContainer_107yd_1";
+const form$2 = "_form_107yd_1";
+const formTitle$1 = "_formTitle_107yd_31";
+const errorText$1 = "_errorText_107yd_45";
+const successText$1 = "_successText_107yd_61";
+const button$2 = "_button_107yd_77";
+const rowControlsItemLabel$1 = "_rowControlsItemLabel_107yd_123";
+const inputContainer = "_inputContainer_107yd_137";
+const buttonTest = "_buttonTest_107yd_145";
+const link$1 = "_link_107yd_169";
+const inputDisabled = "_inputDisabled_107yd_179";
+const labelWithMargin = "_labelWithMargin_107yd_189";
 const styles$e = {
   formContainer: formContainer$1,
   form: form$2,
@@ -9112,15 +9112,15 @@ const integrationSetupDefaults = ({ isNew = false, districtCode = null } = {}) =
   body: { isNew, districtCode }
 });
 const integrationSetupZones = () => integrationRequest("integration-setup/zones", { method: "POST" });
-const container$2 = "_container_yezjy_1";
-const inputWrapper = "_inputWrapper_yezjy_11";
-const input$1 = "_input_yezjy_11";
-const toggle = "_toggle_yezjy_38";
-const clear = "_clear_yezjy_51";
-const dropdown = "_dropdown_yezjy_75";
-const option = "_option_yezjy_89";
-const highlight$1 = "_highlight_yezjy_95";
-const empty = "_empty_yezjy_99";
+const container$2 = "_container_1tdks_1";
+const inputWrapper = "_inputWrapper_1tdks_21";
+const input$1 = "_input_1tdks_21";
+const toggle = "_toggle_1tdks_75";
+const clear = "_clear_1tdks_101";
+const dropdown = "_dropdown_1tdks_149";
+const option = "_option_1tdks_177";
+const highlight$1 = "_highlight_1tdks_189";
+const empty = "_empty_1tdks_197";
 const styles$d = {
   container: container$2,
   inputWrapper,
@@ -9269,8 +9269,8 @@ const SearchableSelect = ({
     ] })
   ] });
 };
-const select__container = "_select__container_1opku_1";
-const select = "_select_1opku_1";
+const select__container = "_select__container_1ng7y_1";
+const select = "_select_1ng7y_1";
 const styles$c = {
   select__container,
   select
@@ -18518,9 +18518,9 @@ const comunas = [
     ]
   }
 ];
-const container$1 = "_container_oz52z_2";
-const selectWrapper = "_selectWrapper_oz52z_6";
-const label$2 = "_label_oz52z_12";
+const container$1 = "_container_10doe_3";
+const selectWrapper = "_selectWrapper_10doe_11";
+const label$2 = "_label_10doe_23";
 const styles$b = {
   container: container$1,
   selectWrapper,
@@ -18992,23 +18992,23 @@ async function runFinalSteps({ api: api2, onStep, isNew = false, regions }) {
   await runSetupStep({ stepId: "zones", call: api2.setupZones, onStep, warnings: warnings2 });
   return { warnings: warnings2 };
 }
-const banner$1 = "_banner_exota_1";
-const bannerRunning = "_bannerRunning_exota_11";
-const bannerSuccess = "_bannerSuccess_exota_17";
-const bannerError = "_bannerError_exota_23";
-const title$2 = "_title_exota_29";
-const message = "_message_exota_35";
-const steps = "_steps_exota_41";
-const step = "_step_exota_41";
-const running = "_running_exota_56";
-const done = "_done_exota_57";
-const warning = "_warning_exota_58";
-const skipped = "_skipped_exota_59";
-const error$1 = "_error_exota_60";
-const icon$1 = "_icon_exota_64";
-const spinner$1 = "_spinner_exota_101";
-const bxIntegrationSpin = "_bxIntegrationSpin_exota_1";
-const warnings = "_warnings_exota_110";
+const banner$1 = "_banner_1idlv_1";
+const bannerRunning = "_bannerRunning_1idlv_21";
+const bannerSuccess = "_bannerSuccess_1idlv_33";
+const bannerError = "_bannerError_1idlv_45";
+const title$2 = "_title_1idlv_57";
+const message = "_message_1idlv_69";
+const steps = "_steps_1idlv_81";
+const step = "_step_1idlv_81";
+const running = "_running_1idlv_111";
+const done = "_done_1idlv_113";
+const warning = "_warning_1idlv_115";
+const skipped = "_skipped_1idlv_117";
+const error$1 = "_error_1idlv_119";
+const icon$1 = "_icon_1idlv_127";
+const spinner$1 = "_spinner_1idlv_201";
+const bxIntegrationSpin = "_bxIntegrationSpin_1idlv_1";
+const warnings = "_warnings_1idlv_219";
 const styles$a = {
   banner: banner$1,
   bannerRunning,
@@ -19057,11 +19057,11 @@ const IntegrationProgress = ({ steps: steps2, outcome, title: title2, message: m
     ]
   }
 );
-const banner = "_banner_tfm3t_12";
-const image = "_image_tfm3t_31";
-const text = "_text_tfm3t_39";
-const title$1 = "_title_tfm3t_46";
-const subtitle$1 = "_subtitle_tfm3t_52";
+const banner = "_banner_efcq6_23";
+const image = "_image_efcq6_61";
+const text = "_text_efcq6_77";
+const title$1 = "_title_efcq6_91";
+const subtitle$1 = "_subtitle_efcq6_103";
 const styles$9 = {
   banner,
   image,
@@ -19077,28 +19077,28 @@ const IntegrationBanner = () => /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { 
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: styles$9.subtitle, children: "Gestiona tus envíos de forma eficiente, cotiza precios y descarga las etiquetas de tus paquetes." })
   ] })
 ] });
-const formContainer = "_formContainer_6hhhy_1";
-const form$1 = "_form_6hhhy_1";
-const formTitle = "_formTitle_6hhhy_17";
-const formDescription = "_formDescription_6hhhy_24";
-const storeIdInput = "_storeIdInput_6hhhy_32";
-const idField = "_idField_6hhhy_52";
-const subTitle = "_subTitle_6hhhy_58";
-const tooltip = "_tooltip_6hhhy_67";
-const tooltipIcon = "_tooltipIcon_6hhhy_74";
-const tooltipText = "_tooltipText_6hhhy_86";
-const errorText = "_errorText_6hhhy_122";
-const successText = "_successText_6hhhy_130";
-const input = "_input_6hhhy_138";
-const button$1 = "_button_6hhhy_159";
-const link = "_link_6hhhy_182";
-const rowControls = "_rowControls_6hhhy_194";
-const rowControlsItem = "_rowControlsItem_6hhhy_202";
-const rowControlsItemLabel = "_rowControlsItemLabel_6hhhy_209";
-const createAccountText = "_createAccountText_6hhhy_216";
-const helperText = "_helperText_6hhhy_223";
-const secondaryButton$1 = "_secondaryButton_6hhhy_230";
-const linkButton$1 = "_linkButton_6hhhy_246";
+const formContainer = "_formContainer_b25u4_1";
+const form$1 = "_form_b25u4_1";
+const formTitle = "_formTitle_b25u4_33";
+const formDescription = "_formDescription_b25u4_47";
+const storeIdInput = "_storeIdInput_b25u4_63";
+const idField = "_idField_b25u4_103";
+const subTitle = "_subTitle_b25u4_115";
+const tooltip = "_tooltip_b25u4_133";
+const tooltipIcon = "_tooltipIcon_b25u4_147";
+const tooltipText = "_tooltipText_b25u4_171";
+const errorText = "_errorText_b25u4_243";
+const successText = "_successText_b25u4_259";
+const input = "_input_b25u4_275";
+const button$1 = "_button_b25u4_317";
+const link = "_link_b25u4_363";
+const rowControls = "_rowControls_b25u4_387";
+const rowControlsItem = "_rowControlsItem_b25u4_403";
+const rowControlsItemLabel = "_rowControlsItemLabel_b25u4_417";
+const createAccountText = "_createAccountText_b25u4_431";
+const helperText = "_helperText_b25u4_445";
+const secondaryButton$1 = "_secondaryButton_b25u4_459";
+const linkButton$1 = "_linkButton_b25u4_491";
 const styles$8 = {
   formContainer,
   form: form$1,
@@ -19423,15 +19423,15 @@ const FormNewIntegrate = ({
     ] })
   ] });
 };
-const modalOverlay = "_modalOverlay_x9myy_1";
-const modalContent$1 = "_modalContent_x9myy_14";
-const warningBox$1 = "_warningBox_x9myy_31";
-const formFields = "_formFields_x9myy_41";
-const fieldGroup = "_fieldGroup_x9myy_48";
-const buttonGroup = "_buttonGroup_x9myy_73";
-const button = "_button_x9myy_73";
-const primaryButton = "_primaryButton_x9myy_89";
-const secondaryButton = "_secondaryButton_x9myy_103";
+const modalOverlay = "_modalOverlay_1jset_1";
+const modalContent$1 = "_modalContent_1jset_27";
+const warningBox$1 = "_warningBox_1jset_61";
+const formFields = "_formFields_1jset_81";
+const fieldGroup = "_fieldGroup_1jset_95";
+const buttonGroup = "_buttonGroup_1jset_145";
+const button = "_button_1jset_145";
+const primaryButton = "_primaryButton_1jset_177";
+const secondaryButton = "_secondaryButton_1jset_205";
 const styles$7 = {
   modalOverlay,
   modalContent: modalContent$1,
@@ -19543,18 +19543,18 @@ const DeveloperToolsForm = ({
     ] })
   ] }) });
 };
-const logsContainer = "_logsContainer_171sx_1";
-const backButton = "_backButton_171sx_10";
-const logsTable = "_logsTable_171sx_22";
-const tableRow = "_tableRow_171sx_42";
-const selected = "_selected_171sx_51";
-const logType = "_logType_171sx_55";
-const error = "_error_171sx_62";
-const info = "_info_171sx_67";
-const logDetail = "_logDetail_171sx_72";
-const pagination = "_pagination_171sx_104";
-const logsDisabledContainer = "_logsDisabledContainer_171sx_135";
-const logsDisabledMessage = "_logsDisabledMessage_171sx_145";
+const logsContainer = "_logsContainer_18afc_1";
+const backButton = "_backButton_18afc_19";
+const logsTable = "_logsTable_18afc_43";
+const tableRow = "_tableRow_18afc_83";
+const selected = "_selected_18afc_101";
+const logType = "_logType_18afc_109";
+const error = "_error_18afc_123";
+const info = "_info_18afc_133";
+const logDetail = "_logDetail_18afc_143";
+const pagination = "_pagination_18afc_207";
+const logsDisabledContainer = "_logsDisabledContainer_18afc_269";
+const logsDisabledMessage = "_logsDisabledMessage_18afc_289";
 const styles$6 = {
   logsContainer,
   backButton,
@@ -19569,16 +19569,7 @@ const styles$6 = {
   logsDisabledContainer,
   logsDisabledMessage
 };
-const DEFAULT_REST_URL = "/wp-json/wc-bluex/v1/";
-const restConfig$1 = () => {
-  const params = typeof window !== "undefined" && window.WCCorreiosIntegrationAdminParams || {};
-  return { restUrl: params.rest_url || DEFAULT_REST_URL, nonce: params.rest_nonce };
-};
-const buildUrl$1 = (endpoint) => {
-  const { restUrl } = restConfig$1();
-  const path = endpoint.replace(/^\//, "");
-  return restUrl.includes("?") ? `${restUrl}${path.replace("?", "&")}` : `${restUrl}${path}`;
-};
+const BASE_URL = "/wp-json/wc-bluex/v1";
 const defaultHeaders = {
   "Content-Type": "application/json"
 };
@@ -19591,14 +19582,11 @@ class ApiError extends Error {
   }
 }
 const fetchWrapper = async (endpoint, options = {}) => {
-  const url = buildUrl$1(endpoint);
-  const { nonce } = restConfig$1();
+  const url = `${BASE_URL}${endpoint}`;
   const fetchOptions = {
-    credentials: "same-origin",
     ...options,
     headers: {
       ...defaultHeaders,
-      ...nonce ? { "X-WP-Nonce": nonce } : {},
       ...options.headers
     }
   };
@@ -19868,12 +19856,12 @@ const Logs = ({ settings, setActiveSection }) => {
     ] })
   ] });
 };
-const sidebar = "_sidebar_h80jo_1";
-const logo = "_logo_h80jo_13";
-const logo__image = "_logo__image_h80jo_20";
-const menu = "_menu_h80jo_25";
-const menu__item = "_menu__item_h80jo_32";
-const menu__item_active = "_menu__item_active_h80jo_49";
+const sidebar = "_sidebar_ukjvj_1";
+const logo = "_logo_ukjvj_25";
+const logo__image = "_logo__image_ukjvj_39";
+const menu = "_menu_ukjvj_49";
+const menu__item = "_menu__item_ukjvj_63";
+const menu__item_active = "_menu__item_active_ukjvj_97";
 const styles$5 = {
   sidebar,
   logo,
@@ -19942,23 +19930,23 @@ const Sidebar = ({ activeSection, setActiveSection }) => {
   ] });
 };
 const Sidebar$1 = reactExports.memo(Sidebar);
-const home = "_home_15mjt_1";
-const hero$1 = "_hero_15mjt_6";
-const hero__image = "_hero__image_15mjt_20";
-const description = "_description_15mjt_25";
-const highlight = "_highlight_15mjt_32";
-const cards = "_cards_15mjt_37";
-const card = "_card_15mjt_37";
-const status = "_status_15mjt_58";
-const statusContainer = "_statusContainer_15mjt_65";
-const statusSuccess = "_statusSuccess_15mjt_72";
-const statusError = "_statusError_15mjt_73";
-const statusIcon = "_statusIcon_15mjt_88";
-const connectButton = "_connectButton_15mjt_93";
-const configSummary = "_configSummary_15mjt_108";
-const configList = "_configList_15mjt_112";
-const helpText = "_helpText_15mjt_122";
-const helpLink = "_helpLink_15mjt_129";
+const home = "_home_93ram_1";
+const hero$1 = "_hero_93ram_11";
+const hero__image = "_hero__image_93ram_39";
+const description = "_description_93ram_49";
+const highlight = "_highlight_93ram_63";
+const cards = "_cards_93ram_73";
+const card = "_card_93ram_73";
+const status = "_status_93ram_115";
+const statusContainer = "_statusContainer_93ram_129";
+const statusSuccess = "_statusSuccess_93ram_143";
+const statusError = "_statusError_93ram_145";
+const statusIcon = "_statusIcon_93ram_175";
+const connectButton = "_connectButton_93ram_185";
+const configSummary = "_configSummary_93ram_215";
+const configList = "_configList_93ram_223";
+const helpText = "_helpText_93ram_243";
+const helpLink = "_helpLink_93ram_257";
 const styles$4 = {
   home,
   hero: hero$1,
@@ -20060,53 +20048,53 @@ const Home = ({
     ] })
   ] });
 };
-const container = "_container_urh6r_1";
-const header = "_header_urh6r_7";
-const title = "_title_urh6r_11";
-const subtitle = "_subtitle_urh6r_18";
-const statusPanel$1 = "_statusPanel_urh6r_24";
-const statusGrid = "_statusGrid_urh6r_32";
-const statusCard = "_statusCard_urh6r_39";
-const statusLabel = "_statusLabel_urh6r_46";
-const statusValue = "_statusValue_urh6r_53";
-const warningBadge = "_warningBadge_urh6r_60";
-const refreshButton = "_refreshButton_urh6r_71";
-const warningMessage = "_warningMessage_urh6r_92";
-const infoMessage = "_infoMessage_urh6r_103";
-const form = "_form_urh6r_114";
-const section$1 = "_section_urh6r_121";
-const sectionTitle$1 = "_sectionTitle_urh6r_133";
-const formRow = "_formRow_urh6r_140";
-const formGroup = "_formGroup_urh6r_147";
-const formHint = "_formHint_urh6r_153";
-const regionSelector = "_regionSelector_urh6r_159";
-const regionActions = "_regionActions_urh6r_163";
-const btnSmall = "_btnSmall_urh6r_169";
-const regionGrid = "_regionGrid_urh6r_185";
-const regionItem = "_regionItem_urh6r_197";
-const methodsGrid = "_methodsGrid_urh6r_204";
-const methodCard = "_methodCard_urh6r_210";
-const methodDesc = "_methodDesc_urh6r_218";
-const optionsGrid = "_optionsGrid_urh6r_226";
-const resultPanel = "_resultPanel_urh6r_232";
-const summaryGrid = "_summaryGrid_urh6r_240";
-const summaryItem = "_summaryItem_urh6r_247";
-const summaryLabel = "_summaryLabel_urh6r_254";
-const summaryValue = "_summaryValue_urh6r_261";
-const warningBox = "_warningBox_urh6r_268";
-const detailsBox = "_detailsBox_urh6r_281";
-const detailsList = "_detailsList_urh6r_289";
-const detailItem = "_detailItem_urh6r_295";
-const detailIcon = "_detailIcon_urh6r_307";
-const detailText = "_detailText_urh6r_312";
-const linkBox = "_linkBox_urh6r_317";
-const linkButton = "_linkButton_urh6r_322";
-const actions = "_actions_urh6r_339";
-const btnPrimary = "_btnPrimary_urh6r_348";
-const btnSecondary = "_btnSecondary_urh6r_372";
-const modal = "_modal_urh6r_395";
-const modalContent = "_modalContent_urh6r_408";
-const modalActions = "_modalActions_urh6r_427";
+const container = "_container_hzl62_1";
+const header = "_header_hzl62_13";
+const title = "_title_hzl62_21";
+const subtitle = "_subtitle_hzl62_35";
+const statusPanel$1 = "_statusPanel_hzl62_47";
+const statusGrid = "_statusGrid_hzl62_63";
+const statusCard = "_statusCard_hzl62_77";
+const statusLabel = "_statusLabel_hzl62_91";
+const statusValue = "_statusValue_hzl62_105";
+const warningBadge = "_warningBadge_hzl62_119";
+const refreshButton = "_refreshButton_hzl62_141";
+const warningMessage = "_warningMessage_hzl62_183";
+const infoMessage = "_infoMessage_hzl62_205";
+const form = "_form_hzl62_227";
+const section$1 = "_section_hzl62_241";
+const sectionTitle$1 = "_sectionTitle_hzl62_265";
+const formRow = "_formRow_hzl62_279";
+const formGroup = "_formGroup_hzl62_293";
+const formHint = "_formHint_hzl62_305";
+const regionSelector = "_regionSelector_hzl62_317";
+const regionActions = "_regionActions_hzl62_325";
+const btnSmall = "_btnSmall_hzl62_337";
+const regionGrid = "_regionGrid_hzl62_369";
+const regionItem = "_regionItem_hzl62_393";
+const methodsGrid = "_methodsGrid_hzl62_407";
+const methodCard = "_methodCard_hzl62_419";
+const methodDesc = "_methodDesc_hzl62_435";
+const optionsGrid = "_optionsGrid_hzl62_451";
+const resultPanel = "_resultPanel_hzl62_463";
+const summaryGrid = "_summaryGrid_hzl62_479";
+const summaryItem = "_summaryItem_hzl62_493";
+const summaryLabel = "_summaryLabel_hzl62_507";
+const summaryValue = "_summaryValue_hzl62_521";
+const warningBox = "_warningBox_hzl62_535";
+const detailsBox = "_detailsBox_hzl62_561";
+const detailsList = "_detailsList_hzl62_577";
+const detailItem = "_detailItem_hzl62_589";
+const detailIcon = "_detailIcon_hzl62_613";
+const detailText = "_detailText_hzl62_623";
+const linkBox = "_linkBox_hzl62_633";
+const linkButton = "_linkButton_hzl62_643";
+const actions = "_actions_hzl62_677";
+const btnPrimary = "_btnPrimary_hzl62_695";
+const btnSecondary = "_btnSecondary_hzl62_743";
+const modal = "_modal_hzl62_789";
+const modalContent = "_modalContent_hzl62_815";
+const modalActions = "_modalActions_hzl62_853";
 const styles$3 = {
   container,
   header,
@@ -20156,17 +20144,17 @@ const styles$3 = {
   modalContent,
   modalActions
 };
-const label$1 = "_label_66y8x_1";
+const label$1 = "_label_1o4j5_1";
 const styles$2 = {
   label: label$1
 };
 const Label = ({ children }) => {
   return /* @__PURE__ */ jsxRuntimeExports.jsx("label", { className: styles$2.label, children });
 };
-const checkboxContainer = "_checkboxContainer_154vz_1";
-const checkboxInput = "_checkboxInput_154vz_13";
-const checkmark = "_checkmark_154vz_21";
-const label = "_label_154vz_60";
+const checkboxContainer = "_checkboxContainer_132zr_1";
+const checkboxInput = "_checkboxInput_132zr_25";
+const checkmark = "_checkmark_132zr_41";
+const label = "_label_132zr_119";
 const styles$1 = {
   checkboxContainer,
   checkboxInput,
@@ -20543,96 +20531,96 @@ function ShippingZones() {
     ] }) })
   ] });
 }
-const statusPanel = "_statusPanel_ssjvk_4";
-const icon = "_icon_ssjvk_53";
-const hero = "_hero_ssjvk_58";
-const heroTop = "_heroTop_ssjvk_69";
-const heroId = "_heroId_ssjvk_77";
-const heroIcon = "_heroIcon_ssjvk_83";
-const heroTitle = "_heroTitle_ssjvk_93";
-const heroSub = "_heroSub_ssjvk_102";
-const heroActions = "_heroActions_ssjvk_108";
-const badge = "_badge_ssjvk_115";
-const badgeDone = "_badgeDone_ssjvk_122";
-const badgeAlmost = "_badgeAlmost_ssjvk_123";
-const badgeNone = "_badgeNone_ssjvk_124";
-const heroBtn = "_heroBtn_ssjvk_126";
-const progressRow = "_progressRow_ssjvk_145";
-const track = "_track_ssjvk_152";
-const fill = "_fill_ssjvk_159";
-const tiles = "_tiles_ssjvk_166";
-const tile = "_tile_ssjvk_166";
-const tileValue = "_tileValue_ssjvk_179";
-const tileLabel = "_tileLabel_ssjvk_187";
-const tileOk = "_tileOk_ssjvk_192";
-const tileWarn = "_tileWarn_ssjvk_193";
-const tileErr = "_tileErr_ssjvk_194";
-const section = "_section_ssjvk_197";
-const sectionHead = "_sectionHead_ssjvk_207";
-const sectionIcon = "_sectionIcon_ssjvk_213";
-const toneViolet = "_toneViolet_ssjvk_222";
-const toneBlue = "_toneBlue_ssjvk_223";
-const toneGreen = "_toneGreen_ssjvk_224";
-const sectionTitle = "_sectionTitle_ssjvk_226";
-const sectionDesc = "_sectionDesc_ssjvk_235";
-const items = "_items_ssjvk_241";
-const item = "_item_ssjvk_241";
-const itemError = "_itemError_ssjvk_264";
-const itemWarning = "_itemWarning_ssjvk_265";
-const itemInfo = "_itemInfo_ssjvk_266";
-const itemUnevaluated = "_itemUnevaluated_ssjvk_267";
-const itemIcon = "_itemIcon_ssjvk_269";
-const itemMain = "_itemMain_ssjvk_275";
-const itemTop = "_itemTop_ssjvk_280";
-const itemTitleRow = "_itemTitleRow_ssjvk_288";
-const itemTitle = "_itemTitle_ssjvk_288";
-const itemMsg = "_itemMsg_ssjvk_301";
-const itemDetail = "_itemDetail_ssjvk_309";
-const itemActions = "_itemActions_ssjvk_318";
-const chip = "_chip_ssjvk_324";
-const chipWarn = "_chipWarn_ssjvk_331";
-const chipOk = "_chipOk_ssjvk_332";
-const chipInfo = "_chipInfo_ssjvk_333";
-const value = "_value_ssjvk_335";
-const note = "_note_ssjvk_345";
-const noteLink = "_noteLink_ssjvk_353";
-const orderRef = "_orderRef_ssjvk_367";
-const btn = "_btn_ssjvk_377";
-const btnBlue = "_btnBlue_ssjvk_400";
-const btnOrange = "_btnOrange_ssjvk_403";
-const spinner = "_spinner_ssjvk_408";
-const bxStatusSpin = "_bxStatusSpin_ssjvk_1";
-const legend = "_legend_ssjvk_423";
-const legendLabel = "_legendLabel_ssjvk_436";
-const legendItem = "_legendItem_ssjvk_437";
-const legendOk = "_legendOk_ssjvk_438";
-const legendWarn = "_legendWarn_ssjvk_439";
-const legendErr = "_legendErr_ssjvk_440";
-const errorBanner = "_errorBanner_ssjvk_442";
-const skel = "_skel_ssjvk_457";
-const bxStatusShimmer = "_bxStatusShimmer_ssjvk_1";
-const skelBlock = "_skelBlock_ssjvk_478";
-const skelWrap = "_skelWrap_ssjvk_479";
-const skelLines = "_skelLines_ssjvk_480";
-const skelTitle = "_skelTitle_ssjvk_481";
-const skelSubtitle = "_skelSubtitle_ssjvk_482";
-const btnLg = "_btnLg_ssjvk_485";
-const btnGhost = "_btnGhost_ssjvk_486";
-const picker = "_picker_ssjvk_489";
-const pickerDesc = "_pickerDesc_ssjvk_490";
-const pickerNote = "_pickerNote_ssjvk_491";
-const pickerLabel = "_pickerLabel_ssjvk_500";
-const search = "_search_ssjvk_502";
-const pickerStatus = "_pickerStatus_ssjvk_517";
-const pickerError = "_pickerError_ssjvk_518";
-const orders = "_orders_ssjvk_520";
-const ordersItem = "_ordersItem_ssjvk_530";
-const order = "_order_ssjvk_367";
-const orderSelected = "_orderSelected_ssjvk_554";
-const orderMain = "_orderMain_ssjvk_556";
-const orderNumber = "_orderNumber_ssjvk_557";
-const orderMeta = "_orderMeta_ssjvk_558";
-const orderMissing = "_orderMissing_ssjvk_559";
+const statusPanel = "_statusPanel_1pzuj_7";
+const icon = "_icon_1pzuj_105";
+const hero = "_hero_1pzuj_115";
+const heroTop = "_heroTop_1pzuj_137";
+const heroId = "_heroId_1pzuj_153";
+const heroIcon = "_heroIcon_1pzuj_165";
+const heroTitle = "_heroTitle_1pzuj_185";
+const heroSub = "_heroSub_1pzuj_203";
+const heroActions = "_heroActions_1pzuj_215";
+const badge = "_badge_1pzuj_229";
+const badgeDone = "_badgeDone_1pzuj_243";
+const badgeAlmost = "_badgeAlmost_1pzuj_245";
+const badgeNone = "_badgeNone_1pzuj_247";
+const heroBtn = "_heroBtn_1pzuj_251";
+const progressRow = "_progressRow_1pzuj_289";
+const track = "_track_1pzuj_303";
+const fill = "_fill_1pzuj_317";
+const tiles = "_tiles_1pzuj_331";
+const tile = "_tile_1pzuj_331";
+const tileValue = "_tileValue_1pzuj_357";
+const tileLabel = "_tileLabel_1pzuj_373";
+const tileOk = "_tileOk_1pzuj_383";
+const tileWarn = "_tileWarn_1pzuj_385";
+const tileErr = "_tileErr_1pzuj_387";
+const section = "_section_1pzuj_393";
+const sectionHead = "_sectionHead_1pzuj_413";
+const sectionIcon = "_sectionIcon_1pzuj_425";
+const toneViolet = "_toneViolet_1pzuj_443";
+const toneBlue = "_toneBlue_1pzuj_445";
+const toneGreen = "_toneGreen_1pzuj_447";
+const sectionTitle = "_sectionTitle_1pzuj_451";
+const sectionDesc = "_sectionDesc_1pzuj_469";
+const items = "_items_1pzuj_481";
+const item = "_item_1pzuj_481";
+const itemError = "_itemError_1pzuj_527";
+const itemWarning = "_itemWarning_1pzuj_529";
+const itemInfo = "_itemInfo_1pzuj_531";
+const itemUnevaluated = "_itemUnevaluated_1pzuj_533";
+const itemIcon = "_itemIcon_1pzuj_537";
+const itemMain = "_itemMain_1pzuj_549";
+const itemTop = "_itemTop_1pzuj_559";
+const itemTitleRow = "_itemTitleRow_1pzuj_575";
+const itemTitle = "_itemTitle_1pzuj_575";
+const itemMsg = "_itemMsg_1pzuj_601";
+const itemDetail = "_itemDetail_1pzuj_617";
+const itemActions = "_itemActions_1pzuj_635";
+const chip = "_chip_1pzuj_647";
+const chipWarn = "_chipWarn_1pzuj_661";
+const chipOk = "_chipOk_1pzuj_663";
+const chipInfo = "_chipInfo_1pzuj_665";
+const value = "_value_1pzuj_669";
+const note = "_note_1pzuj_689";
+const noteLink = "_noteLink_1pzuj_705";
+const orderRef = "_orderRef_1pzuj_733";
+const btn = "_btn_1pzuj_753";
+const btnBlue = "_btnBlue_1pzuj_799";
+const btnOrange = "_btnOrange_1pzuj_805";
+const spinner = "_spinner_1pzuj_815";
+const bxStatusSpin = "_bxStatusSpin_1pzuj_1";
+const legend = "_legend_1pzuj_845";
+const legendLabel = "_legendLabel_1pzuj_871";
+const legendItem = "_legendItem_1pzuj_873";
+const legendOk = "_legendOk_1pzuj_875";
+const legendWarn = "_legendWarn_1pzuj_877";
+const legendErr = "_legendErr_1pzuj_879";
+const errorBanner = "_errorBanner_1pzuj_883";
+const skel = "_skel_1pzuj_913";
+const bxStatusShimmer = "_bxStatusShimmer_1pzuj_1";
+const skelBlock = "_skelBlock_1pzuj_955";
+const skelWrap = "_skelWrap_1pzuj_957";
+const skelLines = "_skelLines_1pzuj_959";
+const skelTitle = "_skelTitle_1pzuj_961";
+const skelSubtitle = "_skelSubtitle_1pzuj_963";
+const btnLg = "_btnLg_1pzuj_969";
+const btnGhost = "_btnGhost_1pzuj_971";
+const picker = "_picker_1pzuj_977";
+const pickerDesc = "_pickerDesc_1pzuj_979";
+const pickerNote = "_pickerNote_1pzuj_981";
+const pickerLabel = "_pickerLabel_1pzuj_999";
+const search = "_search_1pzuj_1003";
+const pickerStatus = "_pickerStatus_1pzuj_1033";
+const pickerError = "_pickerError_1pzuj_1035";
+const orders = "_orders_1pzuj_1039";
+const ordersItem = "_ordersItem_1pzuj_1059";
+const order = "_order_1pzuj_733";
+const orderSelected = "_orderSelected_1pzuj_1107";
+const orderMain = "_orderMain_1pzuj_1111";
+const orderNumber = "_orderNumber_1pzuj_1113";
+const orderMeta = "_orderMeta_1pzuj_1115";
+const orderMissing = "_orderMissing_1pzuj_1117";
 const styles = {
   statusPanel,
   icon,

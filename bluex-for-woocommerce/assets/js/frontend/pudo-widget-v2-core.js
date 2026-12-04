@@ -26,7 +26,7 @@
 		return url;
 	}
 
-	function buildWidgetUrl(config, pageOrigin) {
+	function buildWidgetUrl(config, pageOrigin, display) {
 		var base = resolveBaseUrl(config);
 		if (!base) return '';
 		var params = new URLSearchParams({
@@ -35,6 +35,8 @@
 			ecommerce: config.ecommerce || 'woocommerce',
 			lang: config.lang || 'es',
 		});
+		// 'inline' = checkout de bloques (sin modal); se omite en el modal clásico.
+		if (display === 'inline') params.set('display', 'inline');
 		// Vercel protects the qa/dev deployments; production is public.
 		if (config.widget_bypass_token && base !== (config.widget_base_urls || {}).prod) {
 			params.set('x-vercel-protection-bypass', config.widget_bypass_token);
@@ -180,6 +182,9 @@
 				if (selection && (addressChanged || selection.agency_id !== trim(options.getPersistedAgencyId()))) {
 					addressChanged = false;
 					options.onSelection(selection, data.payload.trigger === 'auto' ? 'auto' : 'user');
+				} else if (selection && data.payload.trigger !== 'auto' && options.onReselect) {
+					// Explicit tap on the point the host already holds: nothing to persist, but the host may need to react (e.g. close the modal).
+					options.onReselect(selection);
 				}
 			} else if (data.type === 'USER_ADDRESS_DETECTED') {
 				options.onAddressDetected(data.payload || {});
